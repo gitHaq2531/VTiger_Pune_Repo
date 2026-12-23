@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+<testng-results ignored="8" total="15" passed="6" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
   <suite started-at="2026-12-23T12:31:22 IST" name="Default suite" finished-at="2026-12-23T12:31:35 IST" duration-ms="13571">
@@ -11,8 +12,23 @@
 =======
   <suite started-at="2026-12-23T15:46:54 IST" name="Suite" finished-at="2026-12-23T15:47:22 IST" duration-ms="27589">
 >>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
+=======
+  <suite started-at="2026-12-23T18:01:54 IST" name="Suite" finished-at="2026-12-23T18:02:27 IST" duration-ms="33424">
+>>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
     <groups>
+      <group name="regression">
+        <method signature="CreateOrgTest.getOrg()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" name="getOrg" class="com.client.VTiger.Organization.CreateOrgTest"/>
+        <method signature="CreateOrgTest.t1()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" name="t1" class="com.client.VTiger.Organization.CreateOrgTest"/>
+        <method signature="CreateOrgTest.getOrg()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" name="getOrg" class="com.client.VTiger.Organization.CreateOrgTest"/>
+        <method signature="CreateOrgTest.t1()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" name="t1" class="com.client.VTiger.Organization.CreateOrgTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="CreateOrgTest.createOrgTest()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" name="createOrgTest" class="com.client.VTiger.Organization.CreateOrgTest"/>
+        <method signature="CreateOrgTest.t2()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" name="t2" class="com.client.VTiger.Organization.CreateOrgTest"/>
+        <method signature="CreateOrgTest.t3()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" name="t3" class="com.client.VTiger.Organization.CreateOrgTest"/>
+      </group> <!-- smoke -->
     </groups>
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
     <test started-at="2026-12-23T12:31:22 IST" name="Default test" finished-at="2026-12-23T12:31:35 IST" duration-ms="13571">
@@ -23,7 +39,11 @@
 =======
     <test started-at="2026-12-23T15:46:54 IST" name="Test" finished-at="2026-12-23T15:47:22 IST" duration-ms="27589">
 >>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
+=======
+    <test started-at="2026-12-23T18:01:54 IST" name="TestRunner1" finished-at="2026-12-23T18:02:02 IST" duration-ms="7846">
+>>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
       <class name="com.client.VTiger.Organization.CreateOrgTest">
+<<<<<<< HEAD
 <<<<<<< HEAD
         <test-method is-config="true" signature="bsConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@15de0b3c]" started-at="2026-12-23T13:10:15 IST" name="bsConfigM" finished-at="2026-12-23T13:10:15 IST" duration-ms="11" status="PASS">
 >>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
@@ -34,14 +54,118 @@
           </reporter-output>
         </test-method> <!-- bsConfigM -->
         <test-method is-config="true" signature="bcConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:46:54 IST" name="bcConfigM" finished-at="2026-12-23T15:46:56 IST" duration-ms="1603" status="PASS">
+=======
+        <test-method is-config="true" signature="bcConfigM(org.testng.xml.XmlTest)[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:01:54 IST" name="bcConfigM" finished-at="2026-12-23T18:01:56 IST" duration-ms="1917" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@9b72e77e]]>
+              </value>
+            </param>
+          </params>
+>>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bcConfigM -->
-        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:46:56 IST" name="bmConfigM" finished-at="2026-12-23T15:46:56 IST" duration-ms="199" status="PASS">
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:01:56 IST" name="bmConfigM" finished-at="2026-12-23T18:01:56 IST" duration-ms="469" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bmConfigM -->
-        <test-method signature="createOrgTest()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:46:56 IST" name="createOrgTest" finished-at="2026-12-23T15:47:20 IST" duration-ms="23313" status="FAIL">
+        <test-method signature="getOrg()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:01:56 IST" name="getOrg" finished-at="2026-12-23T18:01:56 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getOrg -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:01:56 IST" name="amConfigM" finished-at="2026-12-23T18:01:59 IST" duration-ms="3083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:01:59 IST" name="bmConfigM" finished-at="2026-12-23T18:02:01 IST" duration-ms="1198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="t1()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:02:01 IST" name="t1" finished-at="2026-12-23T18:02:01 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- t1 -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:02:01 IST" name="amConfigM" finished-at="2026-12-23T18:02:01 IST" duration-ms="723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="acConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@3c9754d8]" started-at="2026-12-23T18:02:01 IST" name="acConfigM" finished-at="2026-12-23T18:02:02 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfigM -->
+      </class> <!-- com.client.VTiger.Organization.CreateOrgTest -->
+    </test> <!-- TestRunner1 -->
+    <test started-at="2026-12-23T18:01:54 IST" name="TestRunner3" finished-at="2026-12-23T18:02:02 IST" duration-ms="8061">
+      <class name="com.client.VTiger.Organization.CreateOrgTest">
+        <test-method is-config="true" signature="bsConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:01:54 IST" name="bsConfigM" finished-at="2026-12-23T18:01:54 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bsConfigM -->
+        <test-method is-config="true" signature="bcConfigM(org.testng.xml.XmlTest)[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:01:54 IST" name="bcConfigM" finished-at="2026-12-23T18:01:57 IST" duration-ms="3129" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@bc05f85f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bcConfigM -->
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:01:57 IST" name="bmConfigM" finished-at="2026-12-23T18:01:59 IST" duration-ms="1908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="getOrg()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:01:59 IST" name="getOrg" finished-at="2026-12-23T18:01:59 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getOrg -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:01:59 IST" name="amConfigM" finished-at="2026-12-23T18:02:00 IST" duration-ms="897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:02:00 IST" name="bmConfigM" finished-at="2026-12-23T18:02:01 IST" duration-ms="1079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="t1()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:02:01 IST" name="t1" finished-at="2026-12-23T18:02:01 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- t1 -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:02:01 IST" name="amConfigM" finished-at="2026-12-23T18:02:02 IST" duration-ms="710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="acConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:02:02 IST" name="acConfigM" finished-at="2026-12-23T18:02:02 IST" duration-ms="280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfigM -->
+        <test-method is-config="true" signature="asConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@561b6512]" started-at="2026-12-23T18:02:27 IST" name="asConfigM" finished-at="2026-12-23T18:02:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- asConfigM -->
+      </class> <!-- com.client.VTiger.Organization.CreateOrgTest -->
+    </test> <!-- TestRunner3 -->
+    <test started-at="2026-12-23T18:01:54 IST" name="TestRunner2" finished-at="2026-12-23T18:02:27 IST" duration-ms="33424">
+      <class name="com.client.VTiger.Organization.CreateOrgTest">
+        <test-method is-config="true" signature="bcConfigM(org.testng.xml.XmlTest)[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:01:54 IST" name="bcConfigM" finished-at="2026-12-23T18:01:59 IST" duration-ms="5312" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@79f27b6e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bcConfigM -->
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:01:59 IST" name="bmConfigM" finished-at="2026-12-23T18:02:01 IST" duration-ms="2146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="createOrgTest()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:01 IST" name="createOrgTest" finished-at="2026-12-23T18:02:24 IST" duration-ms="22167" status="FAIL">
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
               <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#abcvghjllljhfd"}
@@ -50,9 +174,9 @@ For documentation on this error, please visit: https://www.selenium.dev/document
 Build info: version: '4.49.0', revision: 'bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8aa9ebf3fb6dcc76846119d819fc6acd, findElement {value=abcvghjllljhfd, using=id}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61356}, goog:processID: 19608, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61356/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8aa9ebf3fb6dcc76846119d819fc6acd]]>
+Command: [004181c02f0d7806c884bc48736b7b9e, findElement {value=abcvghjllljhfd, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55077}, goog:processID: 9512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55077/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 004181c02f0d7806c884bc48736b7b9e]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#abcvghjllljhfd"}
@@ -61,9 +185,9 @@ For documentation on this error, please visit: https://www.selenium.dev/document
 Build info: version: '4.49.0', revision: 'bedb24f bedb24f6f703876e7e4c5d506f0d697eb358c720'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [8aa9ebf3fb6dcc76846119d819fc6acd, findElement {value=abcvghjllljhfd, using=id}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61356}, goog:processID: 19608, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61356/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8aa9ebf3fb6dcc76846119d819fc6acd
+Command: [004181c02f0d7806c884bc48736b7b9e, findElement {value=abcvghjllljhfd, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\User\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55077}, goog:processID: 9512, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55077/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 004181c02f0d7806c884bc48736b7b9e
 at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -75,7 +199,7 @@ at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(Elemen
 at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:417)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:411)
-at com.client.VTiger.Organization.CreateOrgTest.createOrgTest(CreateOrgTest.java:24)
+at com.client.VTiger.Organization.CreateOrgTest.createOrgTest(CreateOrgTest.java:25)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -90,49 +214,51 @@ at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:741)
 at org.testng.TestRunner.run(TestRunner.java:616)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
 ]]>
             </full-stacktrace>
           </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createOrgTest -->
-        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:20 IST" name="amConfigM" finished-at="2026-12-23T15:47:20 IST" duration-ms="656" status="PASS">
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:24 IST" name="amConfigM" finished-at="2026-12-23T18:02:24 IST" duration-ms="626" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- amConfigM -->
-        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:20 IST" name="bmConfigM" finished-at="2026-12-23T15:47:20 IST" duration-ms="120" status="PASS">
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:24 IST" name="bmConfigM" finished-at="2026-12-23T18:02:24 IST" duration-ms="108" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- bmConfigM -->
-        <test-method signature="getOrg()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:20 IST" name="getOrg" finished-at="2026-12-23T15:47:20 IST" duration-ms="0" status="PASS">
+        <test-method signature="t2()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:24 IST" name="t2" finished-at="2026-12-23T18:02:24 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getOrg -->
-        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:20 IST" name="amConfigM" finished-at="2026-12-23T15:47:22 IST" duration-ms="1320" status="PASS">
+        </test-method> <!-- t2 -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:24 IST" name="amConfigM" finished-at="2026-12-23T18:02:26 IST" duration-ms="1311" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- amConfigM -->
-        <test-method is-config="true" signature="acConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:22 IST" name="acConfigM" finished-at="2026-12-23T15:47:22 IST" duration-ms="234" status="PASS">
+        <test-method is-config="true" signature="bmConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:26 IST" name="bmConfigM" finished-at="2026-12-23T18:02:27 IST" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bmConfigM -->
+        <test-method signature="t3()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:27 IST" name="t3" finished-at="2026-12-23T18:02:27 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- t3 -->
+        <test-method is-config="true" signature="amConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:27 IST" name="amConfigM" finished-at="2026-12-23T18:02:27 IST" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amConfigM -->
+        <test-method is-config="true" signature="acConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@26b3fd41]" started-at="2026-12-23T18:02:27 IST" name="acConfigM" finished-at="2026-12-23T18:02:27 IST" duration-ms="232" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- acConfigM -->
-        <test-method is-config="true" signature="asConfigM()[pri:0, instance:com.client.VTiger.Organization.CreateOrgTest@bcec361]" started-at="2026-12-23T15:47:22 IST" name="asConfigM" finished-at="2026-12-23T15:47:22 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- asConfigM -->
       </class> <!-- com.client.VTiger.Organization.CreateOrgTest -->
-    </test> <!-- Test -->
+    </test> <!-- TestRunner2 -->
   </suite> <!-- Suite -->
 </testng-results>
