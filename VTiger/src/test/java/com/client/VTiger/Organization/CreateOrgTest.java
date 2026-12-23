@@ -33,7 +33,6 @@ public class CreateOrgTest extends BaseClass
 	{
 		String a="pyramid";
 		String b="PYramid";
-		
 		Assert.assertEquals(a,b);
 		
 		System.out.println("2nd testcase");
