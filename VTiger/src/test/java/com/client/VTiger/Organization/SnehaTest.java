@@ -17,7 +17,7 @@ public class SnehaTest {
 	@Test
 	public void propertiesUtility() throws IOException {
 		
-		FileInputStream fis = new FileInputStream("path");
+		FileInputStream fis = new FileInputStream("C:\\Users\\dell\\Desktop\\commondata.properties");
 		Properties p = new Properties();
 		p.load(fis);
 		p.getProperty("key");
