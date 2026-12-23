@@ -4,13 +4,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
-
 import com.Client.VTiger.genericUtility.FileUtility;
-<<<<<<< HEAD
 import com.clientName.VTiger.ObjectRepository.DocumentsPage;
-=======
 import com.clientName.VTiger.ObjectRepository.Homepage;
->>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
 import com.clientName.VTiger.ObjectRepository.LoginPage;
 
 public class HarshalTest 
@@ -32,20 +28,12 @@ public class HarshalTest
 		lp.getPasswordTF().sendKeys("admin");
 		lp.getLoginBtn().click();
 		
-<<<<<<< HEAD
 		DocumentsPage dp = new DocumentsPage(driver);
 		dp.documentBtn.click();	
 		dp.createBtn.click();
 		dp.title.sendKeys("rutuja");
 		dp.save.submit();
-=======
-		
-		
->>>>>>> branch 'master' of https://github.com/gitHaq2531/VTiger_Pune_Repo
 
-		
-		
-		
 		Homepage hm=new Homepage(driver);
 		hm.getOrgBtn().click();
 		hm.getContactsBtn().click();
