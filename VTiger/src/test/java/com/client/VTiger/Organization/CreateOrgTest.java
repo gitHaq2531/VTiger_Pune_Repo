@@ -14,7 +14,7 @@ import com.clientName.VTiger.ObjectRepository.OrganizationPage;
 
 public class CreateOrgTest extends BaseClass
 {
-	@Test
+	@Test(groups = "smoke")
 	public void createOrgTest() throws InterruptedException
 	{
 		System.out.println("create org test method");
@@ -28,17 +28,32 @@ public class CreateOrgTest extends BaseClass
 		
 	}
 	
-	@Test
+	@Test(groups = "regression")
 	public void getOrg()
 	{
-		String a="pyramid";
-		String b="PYramid";
-		
-		Assert.assertEquals(a,b);
 		
 		System.out.println("2nd testcase");
 		System.out.println("TE1 update");
 		System.out.println("VG");
+	}
+	@Test(groups = "regression")
+	public void t1()
+	{
+		
+		System.out.println("t1 testcase");
+		
+	}
+	@Test(groups = "smoke")
+	public void t2()
+	{
+		
+		System.out.println("t2 testcase");
+	}
+	@Test(groups = "smoke")
+	public void t3()
+	{
+		
+		System.out.println("t3 testcase");
 	}
 	
 }

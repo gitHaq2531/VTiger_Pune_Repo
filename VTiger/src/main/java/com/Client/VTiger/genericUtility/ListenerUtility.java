@@ -23,7 +23,7 @@ public class ListenerUtility implements ITestListener, ISuiteListener {
 		ExtentSparkReporter spark=new ExtentSparkReporter("./ProjectReport/VTigerReport.html");
 		spark.config().setReportName("VTiger_Report");
 		spark.config().setDocumentTitle("VTiger");
-		spark.config().setTheme(Theme.DARK);
+		spark.config().setTheme(Theme.STANDARD);
 		
 		report=new ExtentReports();
 		report.attachReporter(spark);
