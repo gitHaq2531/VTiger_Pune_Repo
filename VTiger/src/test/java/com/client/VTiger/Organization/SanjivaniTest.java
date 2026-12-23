@@ -1,6 +1,5 @@
 package com.client.VTiger.Organization;
 
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class SanjivaniTest {
@@ -15,6 +14,11 @@ public class SanjivaniTest {
 		public void updateTest()
 		{
 			System.out.println("update test method");
+		}
+		
+		@Test
+		public void myMethod() {
+			System.out.println("Hello Everyone");
 		}
 
 
