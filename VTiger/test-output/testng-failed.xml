@@ -3,11 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.client.VTiger.Organization.HarshalTest">
+      <class name="com.client.VTiger.Organization.CreateOrgTest">
         <methods>
-          <include name="EveningBreak"/>
+          <include name="bmConfigM"/>
+          <include name="createOrgTest"/>
+          <include name="bcConfigM"/>
+          <include name="amConfigM"/>
+          <include name="bsConfigM"/>
+          <include name="acConfigM"/>
+          <include name="asConfigM"/>
         </methods>
-      </class> <!-- com.client.VTiger.Organization.HarshalTest -->
+      </class> <!-- com.client.VTiger.Organization.CreateOrgTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
