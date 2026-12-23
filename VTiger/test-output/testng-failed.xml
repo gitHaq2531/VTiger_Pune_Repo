@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.client.VTiger.Organization.HarshalTest">
+      <class name="com.client.VTiger.Organization.LeadsTest">
         <methods>
-          <include name="EveningBreak"/>
+          <include name="Leads"/>
         </methods>
-      </class> <!-- com.client.VTiger.Organization.HarshalTest -->
+      </class> <!-- com.client.VTiger.Organization.LeadsTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
