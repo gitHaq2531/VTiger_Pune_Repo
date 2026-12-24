@@ -19,7 +19,6 @@ public class CreateOrgTest extends BaseClass
 		OrganizationPage orgObj=new OrganizationPage(driver);
 		orgObj.getCreateOrgBtn().click();
 		NewOrganization newOrg=new NewOrganization(driver);
-		driver.findElement(By.id("abcvghjllljhfd"));
 		newOrg.getOrganizationName().sendKeys("Tek Pyramid");
 		Thread.sleep(1000);
 		
