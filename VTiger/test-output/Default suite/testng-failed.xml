@@ -5,7 +5,6 @@
     <classes>
       <class name="com.client.VTiger.Organization.ContactTest">
         <methods>
-          <include name="t1"/>
           <include name="t2"/>
         </methods>
       </class> <!-- com.client.VTiger.Organization.ContactTest -->
