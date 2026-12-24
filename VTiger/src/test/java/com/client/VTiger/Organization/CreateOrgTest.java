@@ -1,12 +1,9 @@
 package com.client.VTiger.Organization;
-
 import java.util.Set;
-
 import org.jspecify.annotations.Nullable;
 import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
-
 import com.Client.VTiger.genericUtility.BaseClass;
 import com.Client.VTiger.genericUtility.WebDriverUtility;
 import com.clientName.VTiger.ObjectRepository.NewOrganization;
@@ -31,8 +28,15 @@ public class CreateOrgTest extends BaseClass
 	@Test(groups = "regression")
 	public void getOrg()
 	{
-		
+
+		String a="pyramid";
+		String b="PYramid";
+		Assert.assertEquals(a,b);
+
 		System.out.println("2nd testcase");
+
+		System.out.println("TE1 update.....");
+
 		System.out.println("TE1 update");
 		System.out.println("VG");
 	}
@@ -55,5 +59,4 @@ public class CreateOrgTest extends BaseClass
 		
 		System.out.println("t3 testcase");
 	}
-	
 }
