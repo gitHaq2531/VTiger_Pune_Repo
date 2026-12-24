@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 
 import com.Client.VTiger.genericUtility.BaseClass;
 
-public class ContactTest extends BaseClass{
+public class ContactTest{
 	@Test(priority = 1)
 	public void createContactTest()
 	{
@@ -22,14 +22,20 @@ public class ContactTest extends BaseClass{
 	{
 		System.out.println("get contact test method");
 	}
-	@Test(priority = 4)
+	@Test
 	public void deleteContactTest()
 	{
 		System.out.println("delete contact test method");
 	}
-	@Test
+	@Test(dependsOnMethods = "t2")
 	public void t1()
 	{
-		System.out.println("TL update");
+		System.out.println("T1 update");
+	}
+	@Test
+	public void t2()
+	{
+		System.out.println("T2 update");
+		Assert.fail();
 	}
 }

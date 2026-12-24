@@ -68,9 +68,7 @@ public void bmConfigM()
 {
 	System.out.println("before method");
 	LoginPage lp=new LoginPage(driver);
-	lp.getUsernameTF().sendKeys(fu.getDataFromProperty("username"));
-	lp.getPasswordTF().sendKeys(fu.getDataFromProperty("password"));
-	lp.getLoginBtn().click();
+	lp.loginToApp();
 	hp=new Homepage(driver);
 	System.out.println("login to app");
 }

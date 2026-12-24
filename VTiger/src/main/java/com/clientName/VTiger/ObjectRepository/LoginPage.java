@@ -5,6 +5,8 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
+import com.Client.VTiger.genericUtility.FileUtility;
+
 public class LoginPage 
 {
 	public LoginPage(WebDriver driver)
@@ -33,5 +35,11 @@ public class LoginPage
 		return loginBtn;
 	}
 	
+	public void loginToApp() {
+		FileUtility fu=new FileUtility();
+		usernameTF.sendKeys(fu.getDataFromProperty("username"));
+		passwordTF.sendKeys(fu.getDataFromProperty("password"));
+		loginBtn.click();
+	}
 	
 }
