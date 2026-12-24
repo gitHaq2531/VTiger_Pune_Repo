@@ -42,7 +42,7 @@ public void bcConfigM(XmlTest test)
 {
 	System.out.println("before class");
 	System.out.println("launch browser");
-	String browser=test.getParameter("browser");
+	String browser=System.getProperty("browser");
 	System.out.println(browser);
 	if(browser.equals("chrome")) {
 		driver=new ChromeDriver();
